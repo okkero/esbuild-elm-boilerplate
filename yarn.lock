@@ -40,9 +40,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@chialab/esbuild-plugin-html@npm:0.19.1":
-  version: 0.19.1
-  resolution: "@chialab/esbuild-plugin-html@npm:0.19.1"
+"@chialab/esbuild-plugin-html@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@chialab/esbuild-plugin-html@npm:0.19.2"
   dependencies:
     "@chialab/esbuild-rna": "npm:^0.19.1"
   peerDependencies:
@@ -50,7 +50,7 @@ __metadata:
   peerDependenciesMeta:
     htmlnano:
       optional: true
-  checksum: 10c0/5d3952ac86541e676c1960927eb1f949a05fb7b41631b078c7fc923f0c2482a0da9a97f5092db26758c1f7c9fb991605e507e5f61d67e29e611910ff62da4266
+  checksum: 10c0/fb4f02fe9dab0d0e3fde61c3f645fede46f146f6f00b143b53652a4b4f80644cb66ee69afb99faf1264158086343a64da9b3e31d9eeee34ab5599b6158544536
   languageName: node
   linkType: hard
 
@@ -815,7 +815,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "esbuild-elm-boilerplate@workspace:."
   dependencies:
-    "@chialab/esbuild-plugin-html": "npm:0.19.1"
+    "@chialab/esbuild-plugin-html": "npm:0.19.2"
     elm: "npm:0.19.1-6"
     elm-format: "npm:0.8.8"
     esbuild: "npm:0.28.0"
